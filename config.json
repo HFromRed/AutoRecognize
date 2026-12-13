@@ -1,0 +1,11 @@
+{
+  "size": 32,
+  "comparison_sizes": [32, 48, 64],
+  "seed": 17,
+  "epochs": 24,
+  "patience": 7,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "validation_sessions": [6, 7],
+  "test_sessions": [8, 9, 10, 11]
+}

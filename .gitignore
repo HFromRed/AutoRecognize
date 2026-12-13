@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+local/
+.train-env/
+vision-*.png
+result.png
+snapshot.png
+rois.json
+.DS_Store
